@@ -85,7 +85,7 @@ Here you will be able to see the views of the project.
 <img width="524" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/2c862c6c-8244-44e8-8b09-6a76659ba3df">
 
 ### US160
-<img width="563" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/b77eb780-1a7d-44ba-a0f0-edf2aa17a027">
+<img width="565" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/3a2b928f-402e-498b-b71e-346b7f094447">
 
 ### US170
 <img width="641" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/6b6d3e1c-0d60-4f63-992c-8e033acac33f">
@@ -94,58 +94,58 @@ Here you will be able to see the views of the project.
 <img width="647" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/1bcdf827-4e88-4813-910b-edc8e7e4dabb">
 
 ### US190
-
+<img width="620" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/b7088093-3d20-4535-9b5e-4efa98adc303">
 
 ### US200
-<img width="360" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/45ad7a56-def9-4bcf-837d-f8edba515bf1">
+<img width="549" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/e71b7bcc-9fa3-411e-92ac-be4b7d8f8dbf">
 
 ### US210
-<img width="301" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/18caed64-de6f-4520-bcb6-7bd4e61a3f83">
+<img width="605" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/cd5d1270-0f2c-4c02-9c65-5919cf313b86">
 
 ### US220
-<img width="334" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/996234ea-e27b-4879-bbd3-eab0318ab6b3">
+<img width="607" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/bd9c0f93-0672-48f5-aff1-795e4be32fd1">
 
 ### US230
-<img width="391" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/8fd2a844-23e3-411f-8977-442f8a77ed0a">
+<img width="635" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/d76e7e85-c4cc-4db3-bd16-d3496e165d11">
 
 ### US240
-<img width="336" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/54f9e517-b211-4c97-b20e-306ced82e5b2">
+<img width="512" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/8901fb5e-ea71-4f80-9709-e5ffadbdabf5">
 
 ### US250
-<img width="351" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/854e3d60-d924-46e8-b7c3-aa27c596e62d">
+<img width="580" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/cf6a829d-8bc7-409f-a773-6e8add291e00">
 
 ### US260
-<img width="317" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/3e91b4f9-612c-42f6-ac68-92560b5dfbc8">
+<img width="627" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/5b23c2e7-af2e-4ead-a741-ebf7ae20b5b7">
 
 ### US270
-<img width="314" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/d3075007-fe31-4ff5-a5d5-68a3e0cd12d9">
+<img width="582" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/dfeee5b7-0478-4c4e-bdfe-6b00c4542601">
 
 ### US280
-<img width="345" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/2a86b58f-9f72-4a70-9675-ff3a1a0bdb3a">
+<img width="563" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/b77eb780-1a7d-44ba-a0f0-edf2aa17a027">
 
 ### US290
-<img width="336" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/559ddf80-6af6-471c-a803-988943a6c934">
+<img width="594" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/33c90f4c-3b60-47f9-95e5-17ea6439ec1c">
 
 ### US300
-<img width="295" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/4910eefe-f06b-4b42-abed-c4d11a5c693c">
+<img width="605" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/80dc7465-3977-4f25-892f-cc95728f94fe">
 
 ### US310
-<img width="353" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/d97b21bd-229f-4ca6-908d-7b140d81ba89">
+<img width="517" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/b1324b52-e719-4088-b945-c9d36cb1b8da">
 
 ### US350
-<img width="286" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/68fa4af5-63d4-41bd-a5f7-de1e9197a412">
+<img width="511" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/416fadd3-893d-4923-9171-a665c5f71f70">
 
 ### US360
-<img width="310" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/da2dd71c-0cfe-48d7-860e-6edfdef0d580">
+<img width="498" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/72b80eae-2e5f-4ef5-9912-1047f16e8a38">
 
 ### US370
-<img width="287" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/1273170d-df90-4914-9d0a-b36aafedcd28">
+<img width="581" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/bd101c33-ab4e-4b09-adbe-a0df1214fc8d">
 
 ### US380
-<img width="297" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/4c985a77-9870-4e9e-b38d-595520932030">
+<img width="582" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/84a7a4a0-e9f4-440f-8998-5f44989759bb">
 
 ### US390
-<img width="311" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/38caef8f-7add-4453-adda-d95d11e9f0e2">
+<img width="592" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/5660a388-7470-4047-908f-33fb1fbdfe87">
 
 
 
