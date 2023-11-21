@@ -1,5 +1,11 @@
 Welcome to the Lab5G103 wiki!
 Here you will be able to see the views of the project.
+## **DOMAIN MODEL**
+<img width="596" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/17cd6e5b-b1b6-4244-815a-b3dcc3d3574b">
+
+## SCENARY VIEW
+<img width="488" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/c623c9c0-e4b1-4950-b029-07dca9e1c1c1">
+
 ## **LOGICAL VIEWS**
 ### LEVEL 1
 <img width="308" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/dea4e8f4-291b-4a67-9f9c-9d457903e160">
@@ -146,6 +152,17 @@ Here you will be able to see the views of the project.
 
 ### US390
 <img width="592" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/5660a388-7470-4047-908f-33fb1fbdfe87">
+
+## IMPLEMENTATION
+### LEVEL 2
+<img width="701" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/de0f8ad8-2f4e-4b77-ba25-70c139f87779">
+
+### LEVEL 3
+<img width="503" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/a367c911-3639-4fb4-bd66-473eb1224189">
+
+## PHISICAL VIEWS
+### LEVEL 2
+<img width="579" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/ebc187f8-73a2-4541-976c-aa9abe457921">
 
 
 
