@@ -4,6 +4,9 @@ Here you will be able to see the views of the project.
 ## **DOMAIN MODEL**
 <img width="596" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/17cd6e5b-b1b6-4244-815a-b3dcc3d3574b">
 
+## **DDD**
+<img width="684" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/9219f800-7c2e-4809-8cac-7ba3a6c15b99">
+
 ## SCENARY VIEW
 <img width="488" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/c623c9c0-e4b1-4950-b029-07dca9e1c1c1">
 
