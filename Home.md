@@ -1,4 +1,5 @@
 Welcome to the Lab5G103 wiki!
+First, to be able to run the project, start with 'npm install'.
 Here you will be able to see the views of the project.
 ## **DOMAIN MODEL**
 <img width="596" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/17cd6e5b-b1b6-4244-815a-b3dcc3d3574b">
