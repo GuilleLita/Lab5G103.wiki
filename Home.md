@@ -229,7 +229,7 @@ Here you will be able to see the views of the project.
 
 ## PHISICAL VIEWS
 ### LEVEL 2
-<img width="579" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/ebc187f8-73a2-4541-976c-aa9abe457921">
+<img width="547" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/33e446a2-2cc1-4cc8-8204-c46d39ba5e12">
 
 
 
