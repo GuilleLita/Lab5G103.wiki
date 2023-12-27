@@ -12,11 +12,10 @@ Here you will be able to see the views of the project.
 
 ## **LOGICAL VIEWS**
 ### LEVEL 1
-<img width="308" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/dea4e8f4-291b-4a67-9f9c-9d457903e160">
+<img width="479" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/33ae5867-b6e7-4fde-b3ab-9c200105c6a3">
 
 ### LEVEL 2
-<img width="517" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/d965c6fc-4f5d-4f2d-be42-5fa98af2dee8">
-
+<img width="616" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/3ff616f9-6571-4bcc-8cc4-c392961826f8">
 
 ### LEVEL 3
 <img width="287" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/271576df-c963-4d87-b0a6-9ffc1b7632ce">
