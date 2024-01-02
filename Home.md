@@ -229,10 +229,10 @@ Here you will be able to see the views of the project.
 
 ## IMPLEMENTATION
 ### LEVEL 2
-<img width="701" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/de0f8ad8-2f4e-4b77-ba25-70c139f87779">
+<img width="617" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/a5af8843-d136-4bc1-825a-eadf26844af0">
 
 ### LEVEL 3
-<img width="503" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/a367c911-3639-4fb4-bd66-473eb1224189">
+<img width="504" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/dd95bd80-e70b-4a39-8423-a34b1e8828ca">
 
 ## PHISICAL VIEWS
 ### LEVEL 2
