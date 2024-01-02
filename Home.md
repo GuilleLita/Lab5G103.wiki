@@ -23,6 +23,8 @@ Here you will be able to see the views of the project.
 <img width="287" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/271576df-c963-4d87-b0a6-9ffc1b7632ce">
 
 <img width="355" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/c5f63569-49bc-4b65-8bac-fcbfd55517a5">
+<img width="387" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/71f16e9b-1aee-4733-b096-d9c78ac3500a">
+<img width="370" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/78bb57f6-54e7-4d35-93eb-f794ec1658ec">
 
 
 <img width="628" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/df1ca92d-5d3e-4734-ae36-dfc61de2618c">
