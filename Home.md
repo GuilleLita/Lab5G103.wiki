@@ -3,6 +3,7 @@ First, to be able to run the project, start with 'npm install'.
 Here you will be able to see the views of the project.
 ## **DOMAIN MODEL**
 <img width="596" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/17cd6e5b-b1b6-4244-815a-b3dcc3d3574b">
+<img width="631" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/5fc89f33-b8f0-43b1-a042-c9c160fb2316">
 
 ## **DDD**
 <img width="684" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/9219f800-7c2e-4809-8cac-7ba3a6c15b99">
@@ -232,7 +233,7 @@ Here you will be able to see the views of the project.
 <img width="617" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/a5af8843-d136-4bc1-825a-eadf26844af0">
 
 ### LEVEL 3
-<img width="504" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/dd95bd80-e70b-4a39-8423-a34b1e8828ca">
+<img width="500" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/b6296f7c-d3b9-4156-8734-764ac88d51e6">
 
 ## PHISICAL VIEWS
 ### LEVEL 2
