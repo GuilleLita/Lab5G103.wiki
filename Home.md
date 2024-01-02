@@ -3,8 +3,7 @@ First, to be able to run the project, start with 'npm install'.
 Here you will be able to see the views of the project.
 ## **DOMAIN MODEL**
 <img width="596" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/17cd6e5b-b1b6-4244-815a-b3dcc3d3574b">
-<img width="631" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/5fc89f33-b8f0-43b1-a042-c9c160fb2316">
-
+<img width="608" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/c43d9560-35bc-487d-b2cf-a37bf0f39f17">
 ## **DDD**
 <img width="684" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/9219f800-7c2e-4809-8cac-7ba3a6c15b99">
 
