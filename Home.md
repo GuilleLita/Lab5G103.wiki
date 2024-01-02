@@ -20,6 +20,7 @@ Here you will be able to see the views of the project.
 <img width="616" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/3ff616f9-6571-4bcc-8cc4-c392961826f8">
 
 ### LEVEL 3
+### Each component is conected to the SGBD thanks to the persistence
 <img width="287" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/271576df-c963-4d87-b0a6-9ffc1b7632ce">
 
 <img width="355" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/c5f63569-49bc-4b65-8bac-fcbfd55517a5">
