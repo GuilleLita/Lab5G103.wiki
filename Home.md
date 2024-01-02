@@ -8,7 +8,7 @@ Here you will be able to see the views of the project.
 <img width="684" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/9219f800-7c2e-4809-8cac-7ba3a6c15b99">
 
 ## SCENARY VIEW
-<img width="488" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/c623c9c0-e4b1-4950-b029-07dca9e1c1c1">
+<img width="633" alt="image" src="https://github.com/GuilleLita/Lab5G103/assets/146733366/4536512f-a769-4c7f-b33a-87addb3ead51">
 
 ## **LOGICAL VIEWS**
 ### LEVEL 1
